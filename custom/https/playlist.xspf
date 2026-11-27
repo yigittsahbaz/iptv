@@ -3031,7 +3031,6 @@
     <track>
       <location>https://aegis-cloudfront-1.tubi.video/45301c94-0d40-4cbb-b342-f5dc7949d76c/playlist.m3u8</location>
       <title>The Bob Ross Channel (720p)</title>
-      <image>https://i.imgur.com/gFHKCbZ.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
         <vlc:id>376</vlc:id>
       </extension>
