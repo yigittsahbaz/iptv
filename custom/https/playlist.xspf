@@ -3262,7 +3262,7 @@
     <track>
       <location>https://cdn4.skygo.mn/live/disk1/Warner/HLSv3-FTA/Warner.m3u8</location>
       <title>Warner TV Asia (720p)</title>
-      <image>https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Warner2018LA.png/960px-Warner2018LA.png</image>
+      <image>https://upload.wikimedia.org/wikipedia/commons/c/c9/WarnerTV_2021.png?utm_source=en.wikipedia.org&amp;utm_campaign=imageinfo&amp;utm_content=original</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
         <vlc:id>405</vlc:id>
         <vlc:option>http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36</vlc:option>
