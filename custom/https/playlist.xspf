@@ -3181,11 +3181,19 @@
       </extension>
     </track>
     <track>
+      <location>https://amg02507-giantpictures-tribeca-xumo-ey2b7.amagi.tv/playlist.m3u8</location>
+      <title>Tribeca Channel (1080p) [Geo-blocked]</title>
+      <image>https://i.imgur.com/JCpFAll.png</image>
+      <extension application="http://www.videolan.org/vlc/playlist/0">
+        <vlc:id>395</vlc:id>
+      </extension>
+    </track>
+    <track>
       <location>https://b6cca454.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9UcnVlQ3JpbWVVS2Zyb21DQlNSZWFsaXR5X0hMUw/playlist.m3u8</location>
       <title>True Crime (1080p)</title>
       <image>https://i.imgur.com/LK2NFst.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>395</vlc:id>
+        <vlc:id>396</vlc:id>
       </extension>
     </track>
     <track>
@@ -3193,7 +3201,7 @@
       <title>True crime fran Viaplay</title>
       <image>https://images.pluto.tv/channels/645cb7857cb4b1000859c57c/colorLogoPNG.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>396</vlc:id>
+        <vlc:id>397</vlc:id>
       </extension>
     </track>
     <track>
@@ -3201,7 +3209,7 @@
       <title>True Crime Network WCVB-TV (720p)</title>
       <image>https://www.freeview.co.uk/sites/default/files/styles/255_wide/public/2023-11/true-crime-logo.png?itok=5RLYkLXR</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>397</vlc:id>
+        <vlc:id>398</vlc:id>
       </extension>
     </track>
     <track>
@@ -3209,7 +3217,7 @@
       <title>TV Land Drama</title>
       <image>https://i.imgur.com/y1rXIAS.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>398</vlc:id>
+        <vlc:id>399</vlc:id>
       </extension>
     </track>
     <track>
@@ -3217,7 +3225,7 @@
       <title>TVCARiB Cinema (720p) [Not 24/7]</title>
       <image>https://i.imgur.com/fvGlwKo.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>399</vlc:id>
+        <vlc:id>400</vlc:id>
       </extension>
     </track>
     <track>
@@ -3225,7 +3233,7 @@
       <title>TVS Drive In Movie (360p)</title>
       <image>https://i.imgur.com/OR9APjb.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>400</vlc:id>
+        <vlc:id>401</vlc:id>
       </extension>
     </track>
     <track>
@@ -3233,7 +3241,7 @@
       <title>TVS Film Noir Network (720p)</title>
       <image>https://i.imgur.com/A4yWhQw.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>401</vlc:id>
+        <vlc:id>402</vlc:id>
       </extension>
     </track>
     <track>
@@ -3241,7 +3249,7 @@
       <title>Unga Mammor</title>
       <image>https://images.pluto.tv/channels/61c1e1c445b45d0007aad03e/colorLogoPNG.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>402</vlc:id>
+        <vlc:id>403</vlc:id>
       </extension>
     </track>
     <track>
@@ -3249,7 +3257,7 @@
       <title>Universal Crime (1080p)</title>
       <image>https://i.imgur.com/OwSlGMu.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>403</vlc:id>
+        <vlc:id>404</vlc:id>
       </extension>
     </track>
     <track>
@@ -3257,7 +3265,7 @@
       <title>Unsolved Mysteries (720p)</title>
       <image>https://i.imgur.com/De3khrX.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>404</vlc:id>
+        <vlc:id>405</vlc:id>
       </extension>
     </track>
     <track>
@@ -3265,7 +3273,7 @@
       <title>Viafree Movies</title>
       <image>https://images.pluto.tv/channels/62bebc3459624e00078209c3/colorLogoPNG.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>405</vlc:id>
+        <vlc:id>406</vlc:id>
       </extension>
     </track>
     <track>
@@ -3273,7 +3281,7 @@
       <title>Warner TV Asia (720p)</title>
       <image>https://upload.wikimedia.org/wikipedia/commons/c/c9/WarnerTV_2021.png?utm_source=en.wikipedia.org&amp;utm_campaign=imageinfo&amp;utm_content=original</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>406</vlc:id>
+        <vlc:id>407</vlc:id>
         <vlc:option>http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36</vlc:option>
       </extension>
     </track>
@@ -3282,7 +3290,7 @@
       <title>Watch it Scream! (720p)</title>
       <image>https://i.imgur.com/bz3Caum.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>407</vlc:id>
+        <vlc:id>408</vlc:id>
       </extension>
     </track>
     <track>
@@ -3290,7 +3298,7 @@
       <title>Weeds &amp; Nurse Jackie (720p)</title>
       <image>https://images.pluto.tv/channels/688a44cf5d73ec0a3f49718b/colorLogoPNG_1756145413989.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>408</vlc:id>
+        <vlc:id>409</vlc:id>
       </extension>
     </track>
     <track>
@@ -3298,7 +3306,7 @@
       <title>Whiplash Cinema (480p)</title>
       <image>https://whiplash.cc/assets/img/channels/whiplashcinema.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>409</vlc:id>
+        <vlc:id>410</vlc:id>
       </extension>
     </track>
     <track>
@@ -3306,7 +3314,7 @@
       <title>Wild &apos;N Out</title>
       <image>https://www.samsung.com/us/smg/content/dam/s7/home/televisions-and-home-theater/tvs/tv-plus/all-channels/08182020/Wild%20N%20Out_190x190.png?raw=true</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>410</vlc:id>
+        <vlc:id>411</vlc:id>
       </extension>
     </track>
     <track>
@@ -3314,7 +3322,7 @@
       <title>Wild at Heart</title>
       <image>https://i.imgur.com/kyVB8Ik.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>411</vlc:id>
+        <vlc:id>412</vlc:id>
       </extension>
     </track>
     <track>
@@ -3322,7 +3330,7 @@
       <title>Wildfire</title>
       <image>https://images.pluto.tv/channels/62b9b63d3bbe9000073c0a2d/colorLogoPNG.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>412</vlc:id>
+        <vlc:id>413</vlc:id>
       </extension>
     </track>
     <track>
@@ -3330,7 +3338,7 @@
       <title>Wu Tang Collection (720p)</title>
       <image>https://i.imgur.com/sz55sBl.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>413</vlc:id>
+        <vlc:id>414</vlc:id>
       </extension>
     </track>
     <track>
@@ -3338,7 +3346,7 @@
       <title>XPTV US (720p)</title>
       <image>https://i.imgur.com/1m7kDmc.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>414</vlc:id>
+        <vlc:id>415</vlc:id>
       </extension>
     </track>
     <track>
@@ -3346,7 +3354,7 @@
       <title>ADO TV (720p)</title>
       <image>https://i.imgur.com/pxFamLr.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>415</vlc:id>
+        <vlc:id>416</vlc:id>
       </extension>
     </track>
     <track>
@@ -3354,7 +3362,7 @@
       <title>Africa 24 Sport (1080p)</title>
       <image>https://i0.wp.com/africa24tv.com/wp-content/uploads/2023/12/LOGO-AFRICASPORT-4-HD-sans-fond.png?fit=512%2C107&amp;ssl=1</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>416</vlc:id>
+        <vlc:id>417</vlc:id>
       </extension>
     </track>
     <track>
@@ -3362,7 +3370,7 @@
       <title>CRTV Sports and Entertainment SD (360p)</title>
       <image>https://i.imgur.com/DiIei9F.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>417</vlc:id>
+        <vlc:id>418</vlc:id>
         <vlc:option>http-referrer=https://crtv.cm/live/crtv-sport</vlc:option>
       </extension>
     </track>
@@ -3371,7 +3379,7 @@
       <title>Equidia (1080p)</title>
       <image>https://i.imgur.com/QPpbRcZ.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>418</vlc:id>
+        <vlc:id>419</vlc:id>
       </extension>
     </track>
     <track>
@@ -3379,7 +3387,7 @@
       <title>Kozoom TV (1080p)</title>
       <image>https://i.imgur.com/M1Ee79b.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>419</vlc:id>
+        <vlc:id>420</vlc:id>
       </extension>
     </track>
     <track>
@@ -3387,7 +3395,7 @@
       <title>L&apos;Equipe (1080p)</title>
       <image>https://i.imgur.com/t35zhM9.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>420</vlc:id>
+        <vlc:id>421</vlc:id>
         <vlc:option>http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36</vlc:option>
       </extension>
     </track>
@@ -3396,7 +3404,7 @@
       <title>Nautical Channel (720p)</title>
       <image>https://i.imgur.com/2ByDyzL.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>421</vlc:id>
+        <vlc:id>422</vlc:id>
       </extension>
     </track>
     <track>
@@ -3404,7 +3412,7 @@
       <title>Trace Sport Stars (1080p)</title>
       <image>https://i.imgur.com/FabFP5A.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>422</vlc:id>
+        <vlc:id>423</vlc:id>
       </extension>
     </track>
     <track>
@@ -3412,7 +3420,7 @@
       <title>Alerte a Malibu</title>
       <image>https://i.imgur.com/hBiB6uk.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>423</vlc:id>
+        <vlc:id>424</vlc:id>
       </extension>
     </track>
     <track>
@@ -3420,7 +3428,7 @@
       <title>Cine 666 by Pluto TV</title>
       <image>https://images.pluto.tv/channels/6823648580b2665220d9e69a/colorLogoPNG-1757404141.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>424</vlc:id>
+        <vlc:id>425</vlc:id>
       </extension>
     </track>
     <track>
@@ -3428,7 +3436,7 @@
       <title>Cine Action by Pluto TV</title>
       <image>https://images.pluto.tv/channels/5f8ed1ff5c39700007e2204a/colorLogoPNG_1752228138963.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>425</vlc:id>
+        <vlc:id>426</vlc:id>
       </extension>
     </track>
     <track>
@@ -3436,7 +3444,7 @@
       <title>Cine by Pluto TV</title>
       <image>https://images.pluto.tv/channels/5f8ed0f17564a300082b676a/colorLogoPNG_1775048900088.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>426</vlc:id>
+        <vlc:id>427</vlc:id>
       </extension>
     </track>
     <track>
@@ -3444,7 +3452,7 @@
       <title>Cine Catastrophe by Pluto TV</title>
       <image>https://images.pluto.tv/channels/65a69ef53af63d000825e0ee/colorLogoPNG_1751272916058.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>427</vlc:id>
+        <vlc:id>428</vlc:id>
       </extension>
     </track>
     <track>
@@ -3452,7 +3460,7 @@
       <title>Cine d&apos;Asie by Pluto TV</title>
       <image>https://images.pluto.tv/channels/62f3e2d000418d00070f7dbc/colorLogoPNG_1751272759694.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>428</vlc:id>
+        <vlc:id>429</vlc:id>
       </extension>
     </track>
     <track>
@@ -3460,7 +3468,7 @@
       <title>Cine Horreur by Pluto TV</title>
       <image>https://images.pluto.tv/channels/66e1978babec540008ce41ac/colorLogoPNG_1751272165674.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>429</vlc:id>
+        <vlc:id>430</vlc:id>
       </extension>
     </track>
     <track>
@@ -3468,7 +3476,7 @@
       <title>Cine Nanar (1080p)</title>
       <image>https://i.imgur.com/YnUZd3W.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>430</vlc:id>
+        <vlc:id>431</vlc:id>
       </extension>
     </track>
     <track>
@@ -3476,7 +3484,7 @@
       <title>Cine Retro by Pluto TV</title>
       <image>https://images.pluto.tv/channels/5f8ed168f72fcd0007e56269/colorLogoPNG_1751272859383.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>431</vlc:id>
+        <vlc:id>432</vlc:id>
       </extension>
     </track>
     <track>
@@ -3484,7 +3492,7 @@
       <title>Cine Romance by Pluto TV</title>
       <image>https://images.pluto.tv/channels/60812fc8539963000707d1e1/colorLogoPNG_1775048649580.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>432</vlc:id>
+        <vlc:id>433</vlc:id>
       </extension>
     </track>
     <track>
@@ -3492,7 +3500,7 @@
       <title>Cine Sci-Fi by Pluto TV</title>
       <image>https://images.pluto.tv/channels/60c34592c911890007f29a73/colorLogoPNG.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>433</vlc:id>
+        <vlc:id>434</vlc:id>
       </extension>
     </track>
     <track>
@@ -3500,7 +3508,7 @@
       <title>Cine Thrillers by Pluto TV</title>
       <image>https://images.pluto.tv/channels/60c3472a51a2050008dad272/colorLogoPNG_1751272093012.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>434</vlc:id>
+        <vlc:id>435</vlc:id>
       </extension>
     </track>
     <track>
@@ -3508,7 +3516,7 @@
       <title>Cine Western (1080p)</title>
       <image>https://i.imgur.com/tteOFkL.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>435</vlc:id>
+        <vlc:id>436</vlc:id>
       </extension>
     </track>
     <track>
@@ -3516,7 +3524,7 @@
       <title>Cine Western by Pluto TV</title>
       <image>https://images.pluto.tv/channels/65cca3e2ec452d0008af3a65/colorLogoPNG_1751272826143.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>436</vlc:id>
+        <vlc:id>437</vlc:id>
       </extension>
     </track>
     <track>
@@ -3524,7 +3532,7 @@
       <title>Emotion L (1080p)</title>
       <image>https://i.imgur.com/MP34aaj.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>437</vlc:id>
+        <vlc:id>438</vlc:id>
       </extension>
     </track>
     <track>
@@ -3532,7 +3540,7 @@
       <title>Frequence Novelas (1080p)</title>
       <image>https://i.imgur.com/fEjNAps.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>438</vlc:id>
+        <vlc:id>439</vlc:id>
       </extension>
     </track>
     <track>
@@ -3540,7 +3548,7 @@
       <title>Helene et les garcons</title>
       <image>https://i.imgur.com/EjjzjF9.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>439</vlc:id>
+        <vlc:id>440</vlc:id>
       </extension>
     </track>
     <track>
@@ -3548,7 +3556,7 @@
       <title>Inazuma Eleven</title>
       <image>https://i.imgur.com/pLv0T3D.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>440</vlc:id>
+        <vlc:id>441</vlc:id>
       </extension>
     </track>
     <track>
@@ -3556,7 +3564,7 @@
       <title>Instant Saga</title>
       <image>https://i.imgur.com/PMpwaQN.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>441</vlc:id>
+        <vlc:id>442</vlc:id>
       </extension>
     </track>
     <track>
@@ -3564,7 +3572,7 @@
       <title>Investigation by Pluto TV</title>
       <image>https://images.pluto.tv/channels/6683cd2fca74680008772545/colorLogoPNG_1747399523793.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>442</vlc:id>
+        <vlc:id>443</vlc:id>
       </extension>
     </track>
     <track>
@@ -3572,7 +3580,7 @@
       <title>Le miracle de l&apos;amour</title>
       <image>https://i.imgur.com/3Xz4hjD.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>443</vlc:id>
+        <vlc:id>444</vlc:id>
       </extension>
     </track>
     <track>
@@ -3580,7 +3588,7 @@
       <title>Les Annees fac</title>
       <image>https://i.imgur.com/M1OjaB0.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>444</vlc:id>
+        <vlc:id>445</vlc:id>
       </extension>
     </track>
     <track>
@@ -3588,7 +3596,7 @@
       <title>Les filles d&apos;a cote</title>
       <image>https://i.imgur.com/dxipSaQ.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>445</vlc:id>
+        <vlc:id>446</vlc:id>
       </extension>
     </track>
     <track>
@@ -3596,7 +3604,7 @@
       <title>Les Nouveaux Detectives</title>
       <image>https://i.imgur.com/ego8ozn.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>446</vlc:id>
+        <vlc:id>447</vlc:id>
       </extension>
     </track>
     <track>
@@ -3604,7 +3612,7 @@
       <title>Lollywood HD TV</title>
       <image>https://i.imgur.com/fQhrsdr.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>447</vlc:id>
+        <vlc:id>448</vlc:id>
       </extension>
     </track>
     <track>
@@ -3612,7 +3620,7 @@
       <title>Louis La Brocante</title>
       <image>https://i.imgur.com/I1w7rFb.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>448</vlc:id>
+        <vlc:id>449</vlc:id>
       </extension>
     </track>
     <track>
@@ -3620,7 +3628,7 @@
       <title>Novela Channel (720p) [Not 24/7]</title>
       <image>https://i.ibb.co/V3pfjfB/novela-channel-telepack.jpg</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>449</vlc:id>
+        <vlc:id>450</vlc:id>
       </extension>
     </track>
     <track>
@@ -3628,7 +3636,7 @@
       <title>Pluto TV 90&apos;s Classics</title>
       <image>https://images.pluto.tv/channels/66b4990746762a00084c2f78/colorLogoPNG.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>450</vlc:id>
+        <vlc:id>451</vlc:id>
       </extension>
     </track>
     <track>
@@ -3636,7 +3644,7 @@
       <title>Pluto TV Brigade Criminelle</title>
       <image>https://images.pluto.tv/channels/684bf01df7d8b74b625b7dd1/colorLogoPNG_1753890939606.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>451</vlc:id>
+        <vlc:id>452</vlc:id>
       </extension>
     </track>
     <track>
@@ -3644,7 +3652,7 @@
       <title>Pluto TV Comedies Cultes</title>
       <image>https://images.pluto.tv/channels/67b4b2d976a934282e92d71c/colorLogoPNG.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>452</vlc:id>
+        <vlc:id>453</vlc:id>
       </extension>
     </track>
     <track>
@@ -3652,7 +3660,7 @@
       <title>Pluto TV Dating (720p)</title>
       <image>https://images.pluto.tv/channels/682318568e6c0f2f6c6e0038/colorLogoPNG_1750772750435.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>453</vlc:id>
+        <vlc:id>454</vlc:id>
       </extension>
     </track>
     <track>
@@ -3660,7 +3668,7 @@
       <title>Pluto TV Polar</title>
       <image>https://images.pluto.tv/channels/5f8ed4dbf6bb0800071ffbcb/colorLogoPNG.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>454</vlc:id>
+        <vlc:id>455</vlc:id>
       </extension>
     </track>
     <track>
@@ -3668,7 +3676,7 @@
       <title>Pluto TV Series Fantastiques</title>
       <image>https://images.pluto.tv/channels/625ec7a1c853fd00073b38fd/colorLogoPNG_1775048560569.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>455</vlc:id>
+        <vlc:id>456</vlc:id>
       </extension>
     </track>
     <track>
@@ -3676,7 +3684,7 @@
       <title>ScreamIN (1080p)</title>
       <image>https://i.imgur.com/tGmKbil.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>456</vlc:id>
+        <vlc:id>457</vlc:id>
       </extension>
     </track>
     <track>
@@ -3684,7 +3692,7 @@
       <title>Serie Max (720p)</title>
       <image>https://i.imgur.com/GaRQXHT.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>457</vlc:id>
+        <vlc:id>458</vlc:id>
       </extension>
     </track>
     <track>
@@ -3692,7 +3700,7 @@
       <title>Series by Pluto TV</title>
       <image>https://images.pluto.tv/channels/5f8ed2d1c34c2300073bf02c/colorLogoPNG_1775048963457.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>458</vlc:id>
+        <vlc:id>459</vlc:id>
       </extension>
     </track>
     <track>
@@ -3700,7 +3708,7 @@
       <title>Sony One Blacklist (1080p)</title>
       <image>https://i.imgur.com/uJC8rXr.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>459</vlc:id>
+        <vlc:id>460</vlc:id>
       </extension>
     </track>
     <track>
@@ -3708,7 +3716,7 @@
       <title>Sony One Favoris (1080p)</title>
       <image>https://i.imgur.com/RO4AM4b.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>460</vlc:id>
+        <vlc:id>461</vlc:id>
       </extension>
     </track>
     <track>
@@ -3716,7 +3724,7 @@
       <title>Sony One Hits Action (1080p)</title>
       <image>https://i.imgur.com/pXsZEsR.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>461</vlc:id>
+        <vlc:id>462</vlc:id>
       </extension>
     </track>
     <track>
@@ -3724,7 +3732,7 @@
       <title>Sony One Hits Comedie (1080p)</title>
       <image>https://i.imgur.com/8sHuxxS.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>462</vlc:id>
+        <vlc:id>463</vlc:id>
       </extension>
     </track>
     <track>
@@ -3732,7 +3740,7 @@
       <title>Tout le monde deteste Chris</title>
       <image>https://images.pluto.tv/channels/67b4b4a21a5ca760802d25fd/colorLogoPNG_1747394750060.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>463</vlc:id>
+        <vlc:id>464</vlc:id>
       </extension>
     </track>
     <track>
@@ -3740,7 +3748,7 @@
       <title>True Crime by Pluto TV</title>
       <image>https://images.pluto.tv/channels/5f914f4b36d67d0007a91a04/colorLogoPNG.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>464</vlc:id>
+        <vlc:id>465</vlc:id>
       </extension>
     </track>
     <track>
@@ -3748,7 +3756,7 @@
       <title>Walker Texas Ranger</title>
       <image>https://i.imgur.com/0N7EhuD.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>465</vlc:id>
+        <vlc:id>466</vlc:id>
       </extension>
     </track>
     <track>
@@ -3756,7 +3764,7 @@
       <title>7 Info</title>
       <image>https://i.imgur.com/jcl1nNR.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>466</vlc:id>
+        <vlc:id>467</vlc:id>
       </extension>
     </track>
     <track>
@@ -3764,7 +3772,7 @@
       <title>Africa 24 (1080p)</title>
       <image>https://africa24tv.com/wp-content/uploads/2021/09/logo.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>467</vlc:id>
+        <vlc:id>468</vlc:id>
       </extension>
     </track>
     <track>
@@ -3772,7 +3780,7 @@
       <title>Africa 24 Sport (1080p)</title>
       <image>https://i0.wp.com/africa24tv.com/wp-content/uploads/2023/12/LOGO-AFRICASPORT-4-HD-sans-fond.png?fit=512%2C107&amp;ssl=1</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>468</vlc:id>
+        <vlc:id>469</vlc:id>
       </extension>
     </track>
     <track>
@@ -3780,7 +3788,7 @@
       <title>Africanews French (720p)</title>
       <image>https://i.imgur.com/5UxU4zc.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>469</vlc:id>
+        <vlc:id>470</vlc:id>
       </extension>
     </track>
     <track>
@@ -3788,7 +3796,7 @@
       <title>Afrik Info TV</title>
       <image>https://i.imgur.com/hz2LOD8.jpeg</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>470</vlc:id>
+        <vlc:id>471</vlc:id>
       </extension>
     </track>
     <track>
@@ -3796,7 +3804,7 @@
       <title>Afrique Media (720p)</title>
       <image>https://i.imgur.com/spQgX7X.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>471</vlc:id>
+        <vlc:id>472</vlc:id>
         <vlc:option>http-referrer=https://odysee.com</vlc:option>
       </extension>
     </track>
@@ -3805,7 +3813,7 @@
       <title>Afrique54 TV (720p)</title>
       <image>https://i.imgur.com/WIaRpiS.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>472</vlc:id>
+        <vlc:id>473</vlc:id>
       </extension>
     </track>
     <track>
@@ -3813,7 +3821,7 @@
       <title>AL24 News</title>
       <image>https://i.imgur.com/vyVEXYL.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>473</vlc:id>
+        <vlc:id>474</vlc:id>
       </extension>
     </track>
     <track>
@@ -3821,7 +3829,7 @@
       <title>Balafon TV [Geo-blocked]</title>
       <image>https://i.imgur.com/EqOzhYw.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>474</vlc:id>
+        <vlc:id>475</vlc:id>
       </extension>
     </track>
     <track>
@@ -3829,7 +3837,7 @@
       <title>Baraka Television (720p) [Not 24/7]</title>
       <image>https://i.imgur.com/IKXddHN.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>475</vlc:id>
+        <vlc:id>476</vlc:id>
       </extension>
     </track>
     <track>
@@ -3837,7 +3845,7 @@
       <title>Benin Web TV (720p)</title>
       <image>https://i.imgur.com/CYy4n0N.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>476</vlc:id>
+        <vlc:id>477</vlc:id>
       </extension>
     </track>
     <track>
@@ -3845,7 +3853,7 @@
       <title>BFM Business (1080p)</title>
       <image>https://i.imgur.com/psqIHn4.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>477</vlc:id>
+        <vlc:id>478</vlc:id>
         <vlc:option>http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36</vlc:option>
       </extension>
     </track>
@@ -3854,7 +3862,7 @@
       <title>BFM Cote d&apos;Azur (1080p)</title>
       <image>https://i.imgur.com/iiVFvIw.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>478</vlc:id>
+        <vlc:id>479</vlc:id>
         <vlc:option>http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36</vlc:option>
       </extension>
     </track>
@@ -3863,7 +3871,7 @@
       <title>BFM DICI Alpes du Sud (1080p)</title>
       <image>https://i.imgur.com/bV77l68.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>479</vlc:id>
+        <vlc:id>480</vlc:id>
         <vlc:option>http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36</vlc:option>
       </extension>
     </track>
@@ -3872,7 +3880,7 @@
       <title>BFM DICI Haute-Provence (1080p)</title>
       <image>https://i.imgur.com/bV77l68.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>480</vlc:id>
+        <vlc:id>481</vlc:id>
         <vlc:option>http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36</vlc:option>
       </extension>
     </track>
@@ -3881,7 +3889,7 @@
       <title>BFM Grand Lille (1080p)</title>
       <image>https://i.imgur.com/HE5xP0r.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>481</vlc:id>
+        <vlc:id>482</vlc:id>
         <vlc:option>http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36</vlc:option>
       </extension>
     </track>
@@ -3890,7 +3898,7 @@
       <title>BFM Grand Littoral (1080p)</title>
       <image>https://i.imgur.com/j7F9MwH.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>482</vlc:id>
+        <vlc:id>483</vlc:id>
         <vlc:option>http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36</vlc:option>
       </extension>
     </track>
@@ -3899,7 +3907,7 @@
       <title>BFM Lyon (1080p)</title>
       <image>https://i.imgur.com/0uiiZRo.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>483</vlc:id>
+        <vlc:id>484</vlc:id>
         <vlc:option>http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36</vlc:option>
       </extension>
     </track>
@@ -3908,7 +3916,7 @@
       <title>BFM Marseille (1080p)</title>
       <image>https://i.imgur.com/h7t0l6q.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>484</vlc:id>
+        <vlc:id>485</vlc:id>
         <vlc:option>http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36</vlc:option>
       </extension>
     </track>
@@ -3917,7 +3925,7 @@
       <title>BFM Normandie (1080p)</title>
       <image>https://i.imgur.com/WWWQ44G.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>485</vlc:id>
+        <vlc:id>486</vlc:id>
         <vlc:option>http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36</vlc:option>
       </extension>
     </track>
@@ -3926,7 +3934,7 @@
       <title>BFM Tech &amp; Co (1080p)</title>
       <image>https://i.imgur.com/FQ0FpXV.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>486</vlc:id>
+        <vlc:id>487</vlc:id>
         <vlc:option>http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36</vlc:option>
       </extension>
     </track>
@@ -3935,7 +3943,7 @@
       <title>BFM TV (1080p)</title>
       <image>https://i.imgur.com/YJCcczD.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>487</vlc:id>
+        <vlc:id>488</vlc:id>
         <vlc:option>http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36</vlc:option>
       </extension>
     </track>
@@ -3944,7 +3952,7 @@
       <title>BFM Var (1080p)</title>
       <image>https://i.imgur.com/vp1oVj3.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>488</vlc:id>
+        <vlc:id>489</vlc:id>
         <vlc:option>http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36</vlc:option>
       </extension>
     </track>
@@ -3953,7 +3961,7 @@
       <title>BFM2 (1080p)</title>
       <image>https://alloforfait.fr/wp-content/uploads/2024/03/logo-bfm2-300x200.jpg</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>489</vlc:id>
+        <vlc:id>490</vlc:id>
       </extension>
     </track>
     <track>
@@ -3961,7 +3969,7 @@
       <title>CGTN French (1080p)</title>
       <image>https://i.imgur.com/BwhledK.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>490</vlc:id>
+        <vlc:id>491</vlc:id>
       </extension>
     </track>
     <track>
@@ -3969,7 +3977,7 @@
       <title>CNews (1080p)</title>
       <image>https://i.imgur.com/sSNhk2g.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>491</vlc:id>
+        <vlc:id>492</vlc:id>
       </extension>
     </track>
     <track>
@@ -3977,7 +3985,7 @@
       <title>CNEWS PRIME (1080p)</title>
       <image>https://www.cnews.fr/themes/cnews/img/cnews-prime.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>492</vlc:id>
+        <vlc:id>493</vlc:id>
       </extension>
     </track>
     <track>
@@ -3985,7 +3993,7 @@
       <title>CRTV News (1080p)</title>
       <image>https://i.imgur.com/5CshVf9.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>493</vlc:id>
+        <vlc:id>494</vlc:id>
       </extension>
     </track>
     <track>
@@ -3993,7 +4001,7 @@
       <title>Espace TV (1080p)</title>
       <image>https://i.imgur.com/R5tbzFI.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>494</vlc:id>
+        <vlc:id>495</vlc:id>
       </extension>
     </track>
     <track>
@@ -4001,7 +4009,7 @@
       <title>Euronews French (720p)</title>
       <image>https://i.imgur.com/8t9mdg9.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>495</vlc:id>
+        <vlc:id>496</vlc:id>
       </extension>
     </track>
     <track>
@@ -4009,7 +4017,7 @@
       <title>Europe 1 TV (1080p)</title>
       <image>https://i.ibb.co/rGqB5FcH/Europe1-TV.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>496</vlc:id>
+        <vlc:id>497</vlc:id>
       </extension>
     </track>
     <track>
@@ -4017,7 +4025,7 @@
       <title>Filinfo TV (1080p)</title>
       <image>https://i.imgur.com/KG93Tvn.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>497</vlc:id>
+        <vlc:id>498</vlc:id>
       </extension>
     </track>
     <track>
@@ -4025,7 +4033,7 @@
       <title>For You TV</title>
       <image>https://i.imgur.com/1oMboXL.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>498</vlc:id>
+        <vlc:id>499</vlc:id>
       </extension>
     </track>
     <track>
@@ -4033,7 +4041,7 @@
       <title>France 24 (1080p)</title>
       <image>https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Estrella_TV_Logo_2020.png/500px-Estrella_TV_Logo_2020.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>499</vlc:id>
+        <vlc:id>500</vlc:id>
       </extension>
     </track>
     <track>
@@ -4041,7 +4049,7 @@
       <title>Haiti News Channel (1080p) [Not 24/7]</title>
       <image>https://m.media-amazon.com/images/I/51bJg+c7vRL.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>500</vlc:id>
+        <vlc:id>501</vlc:id>
       </extension>
     </track>
     <track>
@@ -4049,7 +4057,7 @@
       <title>HC2 TV</title>
       <image>https://i.imgur.com/CV38429.jpeg</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>501</vlc:id>
+        <vlc:id>502</vlc:id>
       </extension>
     </track>
     <track>
@@ -4057,7 +4065,7 @@
       <title>i24NEWS French (1080p)</title>
       <image>https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/LOGO_i24NEWS.png/960px-LOGO_i24NEWS.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>502</vlc:id>
+        <vlc:id>503</vlc:id>
       </extension>
     </track>
     <track>
@@ -4065,7 +4073,7 @@
       <title>Ici RDI (720p)</title>
       <image>https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/ICI_RDI_logo.svg/960px-ICI_RDI_logo.svg.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>503</vlc:id>
+        <vlc:id>504</vlc:id>
       </extension>
     </track>
     <track>
@@ -4073,7 +4081,7 @@
       <title>ICONE TV</title>
       <image>https://i.imgur.com/Aws11wj.jpeg</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>504</vlc:id>
+        <vlc:id>505</vlc:id>
       </extension>
     </track>
     <track>
@@ -4081,7 +4089,7 @@
       <title>LCN [Geo-blocked]</title>
       <image>https://i.imgur.com/iKDLgOG.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>505</vlc:id>
+        <vlc:id>506</vlc:id>
       </extension>
     </track>
     <track>
@@ -4089,7 +4097,7 @@
       <title>Le Monde en 24h</title>
       <image>https://i.imgur.com/2igwi7g.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>506</vlc:id>
+        <vlc:id>507</vlc:id>
       </extension>
     </track>
     <track>
@@ -4097,7 +4105,7 @@
       <title>Medi1TV Afrique (1080p)</title>
       <image>https://i.imgur.com/a20DHnj.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>507</vlc:id>
+        <vlc:id>508</vlc:id>
       </extension>
     </track>
     <track>
@@ -4105,7 +4113,7 @@
       <title>Medi1TV Maghreb (1080p)</title>
       <image>https://i.imgur.com/F5OFQsp.jpeg</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>508</vlc:id>
+        <vlc:id>509</vlc:id>
       </extension>
     </track>
     <track>
@@ -4113,7 +4121,7 @@
       <title>Monaco Info (1080p)</title>
       <image>https://i.imgur.com/dIrKYH7.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>509</vlc:id>
+        <vlc:id>510</vlc:id>
       </extension>
     </track>
     <track>
@@ -4121,7 +4129,7 @@
       <title>NW Info (576p)</title>
       <image>https://i.imgur.com/UDEY91v.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>510</vlc:id>
+        <vlc:id>511</vlc:id>
       </extension>
     </track>
     <track>
@@ -4129,7 +4137,7 @@
       <title>Panafrican Media TV (480p)</title>
       <image>https://i.imgur.com/wneSSYM.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>511</vlc:id>
+        <vlc:id>512</vlc:id>
       </extension>
     </track>
     <track>
@@ -4137,7 +4145,7 @@
       <title>Press TV French (1080p)</title>
       <image>https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Press_TV_logo.svg/960px-Press_TV_logo.svg.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>512</vlc:id>
+        <vlc:id>513</vlc:id>
       </extension>
     </track>
     <track>
@@ -4145,7 +4153,7 @@
       <title>RT France (1080p) [Geo-blocked]</title>
       <image>https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/RT-France-logo.svg/960px-RT-France-logo.svg.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>513</vlc:id>
+        <vlc:id>514</vlc:id>
       </extension>
     </track>
     <track>
@@ -4153,7 +4161,7 @@
       <title>RTS Info (1080p)</title>
       <image>https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/switzerland/rts-info-ch.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>514</vlc:id>
+        <vlc:id>515</vlc:id>
       </extension>
     </track>
     <track>
@@ -4161,7 +4169,7 @@
       <title>SunuLabel TV (480p) [Not 24/7]</title>
       <image>https://i.imgur.com/Ibp7IBk.jpeg</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>515</vlc:id>
+        <vlc:id>516</vlc:id>
       </extension>
     </track>
     <track>
@@ -4169,7 +4177,7 @@
       <title>TV5Monde Info (720p)</title>
       <image>https://i.imgur.com/AJx5Fy2.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>516</vlc:id>
+        <vlc:id>517</vlc:id>
       </extension>
     </track>
     <track>
@@ -4177,7 +4185,7 @@
       <title>Dossiers FBI</title>
       <image>https://i.imgur.com/8Zx6dA7.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>517</vlc:id>
+        <vlc:id>518</vlc:id>
       </extension>
     </track>
     <track>
@@ -4185,7 +4193,7 @@
       <title>Francophonie24 (1080p)</title>
       <image>https://i.imgur.com/uM1v1sd.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>518</vlc:id>
+        <vlc:id>519</vlc:id>
       </extension>
     </track>
     <track>
@@ -4193,7 +4201,7 @@
       <title>Into Crime (1080p)</title>
       <image>https://i.imgur.com/43at4M2.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>519</vlc:id>
+        <vlc:id>520</vlc:id>
       </extension>
     </track>
     <track>
@@ -4201,7 +4209,7 @@
       <title>NatureTime France (1080p)</title>
       <image>https://i.imgur.com/72JmyjM.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>520</vlc:id>
+        <vlc:id>521</vlc:id>
       </extension>
     </track>
     <track>
@@ -4209,7 +4217,7 @@
       <title>Pluto TV Animaux</title>
       <image>https://images.pluto.tv/channels/60925a44f0350600075a1fdc/colorLogoPNG.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>521</vlc:id>
+        <vlc:id>522</vlc:id>
       </extension>
     </track>
     <track>
@@ -4217,7 +4225,7 @@
       <title>Pluto TV Aventure</title>
       <image>https://images.pluto.tv/channels/611e7811eb9daf000764cbfd/colorLogoPNG.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>522</vlc:id>
+        <vlc:id>523</vlc:id>
       </extension>
     </track>
     <track>
@@ -4225,7 +4233,7 @@
       <title>Pluto TV Histoire (720p)</title>
       <image>https://images.pluto.tv/channels/611e771e2f5f180007002224/colorLogoPNG.png</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>523</vlc:id>
+        <vlc:id>524</vlc:id>
       </extension>
     </track>
     <track>
@@ -4233,7 +4241,7 @@
       <title>RL PRO TV</title>
       <image>https://i.imgur.com/PIBtCEN.jpeg</image>
       <extension application="http://www.videolan.org/vlc/playlist/0">
-        <vlc:id>524</vlc:id>
+        <vlc:id>525</vlc:id>
       </extension>
     </track>
   </trackList>
@@ -4656,9 +4664,9 @@
       <vlc:item tid="412"/>
       <vlc:item tid="413"/>
       <vlc:item tid="414"/>
+      <vlc:item tid="415"/>
     </vlc:node>
     <vlc:node title="FR | Sports">
-      <vlc:item tid="415"/>
       <vlc:item tid="416"/>
       <vlc:item tid="417"/>
       <vlc:item tid="418"/>
@@ -4666,9 +4674,9 @@
       <vlc:item tid="420"/>
       <vlc:item tid="421"/>
       <vlc:item tid="422"/>
+      <vlc:item tid="423"/>
     </vlc:node>
     <vlc:node title="FR | Movies &amp; Series">
-      <vlc:item tid="423"/>
       <vlc:item tid="424"/>
       <vlc:item tid="425"/>
       <vlc:item tid="426"/>
@@ -4711,9 +4719,9 @@
       <vlc:item tid="463"/>
       <vlc:item tid="464"/>
       <vlc:item tid="465"/>
+      <vlc:item tid="466"/>
     </vlc:node>
     <vlc:node title="FR | News">
-      <vlc:item tid="466"/>
       <vlc:item tid="467"/>
       <vlc:item tid="468"/>
       <vlc:item tid="469"/>
@@ -4764,9 +4772,9 @@
       <vlc:item tid="514"/>
       <vlc:item tid="515"/>
       <vlc:item tid="516"/>
+      <vlc:item tid="517"/>
     </vlc:node>
     <vlc:node title="FR | Documentary">
-      <vlc:item tid="517"/>
       <vlc:item tid="518"/>
       <vlc:item tid="519"/>
       <vlc:item tid="520"/>
@@ -4774,6 +4782,7 @@
       <vlc:item tid="522"/>
       <vlc:item tid="523"/>
       <vlc:item tid="524"/>
+      <vlc:item tid="525"/>
     </vlc:node>
   </extension>
 </playlist>
